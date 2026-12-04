@@ -38,3 +38,16 @@
 # ^C
 
 # 
+./tempmon.c: line 5: syntax error: unexpected "("
+# ./tempmon
+Temperature: 37.861 C
+Temperature: 37.850 C
+Temperature: 37.844 C
+Temperature: 37.853 C
+Temperature: 37.844 C
+Temperature: 37.865 C
+Temperature: 37.867 C
+Temperature: 37.848 C
+^C
+# 
+
